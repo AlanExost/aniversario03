@@ -1,0 +1,155 @@
+
+
+:root {
+    /* Colores Románticos */
+    --blanco: #ffffff; 
+    --crema-fondo: #fffbf7; /* Un blanco roto, más cálido */
+    --oscuro: #5c3a3a; /* Un marrón rojizo oscuro en lugar de negro puro, es más suave */
+    
+    --primario: #e75480; /* Un rosa fuerte y elegante (Dark Pink) para títulos */
+    --secundario: #ffc2d1; /* Un rosa pastel suave para fondos o detalles secundarios */
+    --terciario: #ff9eb5; /* Un tono intermedio */
+    
+    --gris-calido: #9e8787; /* Un gris con subtono cálido para textos secundarios */
+
+    --gradiente-inicio: #ffe8f0; /* Rosa muy pálido para el fondo */
+    --gradiente-fin: #fffbf7; /* Crema para el final del gradiente */
+    --rojo: #722F37;
+    --violeta: #ce97eb;
+    -rojo: #722F37;
+    --azul: #86d3f9;
+}
+
+/*GLOBALES*/
+
+html{
+    font-size: 62.5%;
+    box-sizing: border-box; /*Hack para Box Model*/
+}
+
+*, *:before, *:after{
+    box-sizing: inherit;
+}
+
+/*  *= selecciona todos los elementos de html*/
+
+body {
+    font-size: 16px;/* 1rem = 10px */ 
+    font-family: 'Quicksand', sans-serif; /* Cambiamos Krub por Quicksand */
+    color: var(--oscuro);
+    background-image:linear-gradient(to top, var(--gradiente-inicio) 0%, var(--gradiente-fin) 100% ); /*degradados de color del fondo de la pagina */
+    line-height: 1.6;
+}
+
+.contenedor{/*le da diseño a las barras de navegacion, separacion, centrado, etc*/
+    max-width: 120rem; /*toma 1200 px como maximo y solamente si hay ese espacio disponible, si no toma el 100% q es el ancho q toma por default el contenedor */
+    margin: 0 auto 0 auto ; /*(margin hace lo mismo q arriba, el primer valor es equvalente
+    a margin-top, el segundo a margin-right, el tercero a margin-bottom y el ultimo
+    a margin-left)*/
+}
+ /*margin-top: 0 ;/*margen hacia arriba, agrega separacion de acuerdo a los pixeles
+    margin-right:auto ; margen a la derecha
+    margin-bottom: 0; margen hacia abajo
+    margin-left:auto ;*/
+
+
+@media (min-width: 468px) {
+    .boton{
+        width: auto;
+    }
+}
+
+.sombra{
+    /* Sombra con un tono rosado en lugar de gris puro */
+    -webkit-box-shadow: 0px 5px 20px 0px rgba(231, 84, 128, 0.15);
+    -moz-box-shadow: 0px 5px 20px 0px rgba(231, 84, 128, 0.15);
+    box-shadow: 0px 5px 20px 0px rgba(231, 84, 128, 0.15);
+    
+    /* Fondo crema muy suave en lugar de blanco puro */
+    background-color: var(--blanco); 
+    padding: 3rem; /* Un poco más de espacio */
+    border-radius: 1.5rem; /* Bordes más redondeados son más amigables */
+    border: 1px solid var(--secundario); /* Un borde rosa muy finito opcional */
+}
+
+/*TIPOGRAFIA*/
+h1 {
+    font-size: 5rem; /* El título principal ahora es más grande y llamativo */
+    margin-bottom: 1rem;
+}
+
+h2 {
+    font-size: 4rem;
+    margin-top: 2rem;
+}
+
+h3 {
+    font-size: 3rem;
+}
+
+h1,h2,h3{
+    text-align: center;
+    color: var(--violeta);
+    text-shadow: 1px 1px 2px rgba(231, 84, 128, 0.2);
+    font-family: 'Dancing Script', cursive; 
+    font-weight: 700;
+}
+
+
+
+/*HERO*/
+.hero{
+    /* Aumenté un poco la altura */
+    height: 200px; 
+    position: relative; 
+    margin-bottom: 4rem; /* Corregí margin: 8rem; a margin-bottom para que no empuje a los lados */
+    /* Un fondo gradiente rosa para el encabezado */
+    background-image: linear-gradient(to right, var(--azul), var(--violeta));
+    /* Redondear las esquinas inferiores para un toque moderno */
+    border-bottom-left-radius: 2rem;
+    border-bottom-right-radius: 2rem;
+    box-shadow: 0px 4px 10px rgba(231, 84, 128, 0.3);
+}
+
+/* Aseguramos que el texto y el primer corazón sean blancos dentro del hero */
+.contenido-hero {
+    /* ... tus otras propiedades position, width etc se quedan igual ... */
+    color: var(--blanco);
+}
+/* Asegura que el H1 también sea blanco solo en esta sección */
+.contenido-hero h1 {
+    color: var(--blanco);
+    text-shadow: none; /* Quitamos la sombra rosa aquí */
+}
+
+.contenido-hero{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.contenido-hero h2,
+.contenido-hero p {
+    text-align: justify;
+    color: var(--gris-calido);
+    line-height: 1.6; /* Un poco más de espacio entre líneas se ve más elegante */
+}
+
+
+.icono{
+
+    /* Agrega esto para que el SVG se pinte de rosa */
+    color: var(--primario); 
+    margin: 2rem auto; /* Centrado y separado */
+}
+
+p {
+    text-align: justify;
+    line-height: 1.8; /* Esto da aire entre líneas y hace que se vea más elegante */
+    hyphens: auto;   /* Esto ayuda a que, si una palabra es muy larga, se corte con un guion y no deje huecos blancos grandes */
+}
+/*me quede en el 26*/
